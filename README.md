@@ -30,3 +30,4 @@ Excel (Pivot Tables, Charts, Slicers)
 
 ## Author
 Pratik Karande · LinkedIn: linkedin.com/in/pratikkarande7685
+(https://github.com/pratikpk7685-sys/Road-accident-dashboard-excel/blob/main/Accident%20Dashboard.png)
