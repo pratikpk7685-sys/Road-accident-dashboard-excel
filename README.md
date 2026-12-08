@@ -24,10 +24,9 @@ Total casualties, casualties by severity, vehicle type, monthly trend
 Excel (Pivot Tables, Charts, Slicers)
 
 ## Files
-- dashboard.png – dashboard screenshot
-- project-slides.pdf – project walkthrough
-- sample-data.csv – first 5,000 rows of the cleaned data
-- Link to full Excel file: [add Google Drive link]
+- dashboard.png – [https://github.com/pratikpk7685-sys/Road-accident-dashboard-excel/blob/main/Accident%20Dashboard.png]
+- project-slides.pdf – [https://github.com/pratikpk7685-sys/Road-accident-dashboard-excel/blob/main/Road%20Accident%20Analysis%202021-2022.pdf]
+- Link to full Excel file: [https://docs.google.com/spreadsheets/d/1Rp0CkRnuEfZXGjZ45mSLvJRjagy2m7w86OP5--Y9Yes/edit?usp=sharing]
 
 ## Author
 Pratik Karande · LinkedIn: linkedin.com/in/pratikkarande7685
